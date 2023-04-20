@@ -1,10 +1,10 @@
 # Charu3 SE Specification
 
-## Supported OS
+### Supported OS
 
 Microsoft Windows Vista and later
 
-## Charu3.ini file
+### Charu3.ini file
 
 The location of the `Charu3.ini` and log files for each user has been moved to `%AppData%\Charu3` folder.
 
