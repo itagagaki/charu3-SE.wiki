@@ -1,3 +1,5 @@
+# Charu3 SE Specification
+
 ### Supported OS
 
 Microsoft Windows Vista and later
