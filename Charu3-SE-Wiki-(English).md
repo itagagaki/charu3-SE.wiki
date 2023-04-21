@@ -1,4 +1,4 @@
-# Charu3 SE Specification
+# Charu3 SE - Specification and Usage
 
 ### Supported OS
 
