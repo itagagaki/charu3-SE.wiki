@@ -6,7 +6,7 @@ Microsoft Windows Vista以降
 
 ### Charu3.ini ファイル
 
-設定保存ファイル `Charu3.ini` とログファイルの場所は `%AppData%\Charu3` フォルダーに移動しました。
+ユーザー設定保存ファイル `Charu3.ini` とログファイルの場所は `%AppData%\Charu3` フォルダーに移動しました。
 
 Windows 10では `%AppData%` は一般的には `C:\Users\(user name)\AppData\Roaming` です。
 
