@@ -1,4 +1,4 @@
-# Charu3 SE 仕様
+# Charu3 SE - 仕様と使用法
 
 ### 対応OS
 
