@@ -10,4 +10,4 @@ The location of the Charu3.ini and log files for each user has been moved to %Ap
 
 For Windows 10, %AppData% is usually C:\Users\(user name)\AppData\Roaming.
 
-`AppData` is normally a hidden folder, so to view it in Explorer, check 'Show hidden folders' on the View tab in Explorer.
+`AppData` is normally a hidden folder, so to view it in Explorer, check 'Show hidden folders' on the 'View' tab in Explorer.
