@@ -2,7 +2,7 @@
 
 ### 対応OS
 
-Microsoft Windows Vista以降
+Microsoft Windows Vista 以降
 
 ### データファイルの指定
 
