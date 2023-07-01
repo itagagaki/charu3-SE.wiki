@@ -46,6 +46,15 @@ Some applications may keys other than `Ctrl+V` for pasting. (For example, `Ctrl+
 Therefore, you can also configure copy and paste keys according to the caption (title) of the active window.
 Please add the configuration to "Configuration in specific windows" in the "Key Event Settings" tab of the "Configuration" menu.
 
+### One-Time Data
+### History Folder
+### Stock Mode
+### Optional Properties for Data
+### Substitution and Snippets
+### Plugins
+### Data Tree View Operation (Mouse and Keyboard)
+### Searching
+### Customizing Data Tree View Style
 
 ### Information: Location of user settings file
 
