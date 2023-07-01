@@ -4,13 +4,51 @@
 
 Microsoft Windows Vista and later
 
-### Specify a data file
+### Installation Instructions
 
-When you start Charu3 SE for the first time, first specify a data file using the [データファイル切り替え(D)] in the context menu that appears when you right-click.
-The data file format of Charu3 SE is the same as that of Charu3.
+Extract the zip file to a location of your choice. There is no installer. System repositories are not used.
 
-### Charu3.ini file
+### Run
 
-The location of the User's configuration save file `Charu3.ini` and log files for each user has been moved to `%AppData%\Charu3` folder.
-For Windows 10, `%AppData%` is usually `C:\Users\(user name)\AppData\Roaming`.
-`AppData` is normally a hidden folder, so to view it in Explorer, check 'Show hidden folders' on the 'View' tab in Explorer.
+Run Charu3.exe at the extracted location.
+
+### Specifying a Data File
+
+When you run Charu3 SE for the first time, a dialog box will appear asking you to create a data file or open an existing data file.
+Please create your own data file in the folder of your choice.
+The data file format of Charu3 SE is the same as that of Charu3 and has not been changed at all, so if you have Charu3 data, you can specify it.
+
+Once the data file has been successfully set, the dialog will not appear again.
+The data file can be switched in the menu.
+
+### Run automatically at Windows startup
+
+Press the Windows logo key + R key, type `shell:startup` and select OK. This will open the Startup folder.
+Paste the Charu3.exe shortcut there.
+
+### The Menu
+
+To open the menu, right-click on the notification area icon.
+
+### Basic Usage
+
+The user can register the canned text that he/she often enters as data.
+This data is in the form of a tree-structured list that can be selected or edited in the "Data Tree View" window.
+The Data Tree View window can be popped up with any hotkey.
+(Or, by default, it can be opened by left-clicking on the notification area icon.)
+Which hotkey to be used can be set in the "General" tab of the "Settings" menu.
+The initial setting is `Alt+X`.
+
+Selecting an item in the data tree view and typing `Eneter` or double-clicking the item will paste the data (text) of that item into the currently active window.
+This is done by placing the text into the system clipboard once and letting Charu3 SE automatically type the keys to paste (typically `Ctrl+V`).
+
+Some applications may keys other than `Ctrl+V` for pasting. (For example, `Ctrl+Y` for Emacs).
+Therefore, you can also configure copy and paste keys according to the caption (title) of the active window.
+Please add the configuration to "Configuration in specific windows" in the "Key Event Settings" tab of the "Configuration" menu.
+
+
+### Information: Location of user settings file
+
+The location of the user settings save file `settings.json` and the state save file `state.json` is the folder `%AppData%\Charu3`.
+In Windows 10 `%AppData%` is usually `C:\Users\(user name)\AppData\Roaming`.
+Normally `AppData` is a hidden folder, so to view it in Explorer, select the Show hidden files option in the View tab of Explorer.
