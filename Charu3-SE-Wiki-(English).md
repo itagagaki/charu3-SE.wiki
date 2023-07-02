@@ -55,6 +55,7 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 ### Data Tree View Operation (Mouse and Keyboard)
 ### Searching
 ### Customizing Data Tree View Style
+#### Data Tree Item Icon
 
 ### Information: Location of user settings file
 
