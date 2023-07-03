@@ -28,7 +28,7 @@ Paste the Charu3.exe shortcut there.
 
 ### The Menu
 
-To open the menu, right-click on the notification area icon.
+To open the menu, right-click on the notification area icon ![image](https://github.com/itagagaki/charu3-SE/assets/71218184/48a3841d-76ab-448f-93e8-5651e73246c5)
 
 ### Basic Usage
 
