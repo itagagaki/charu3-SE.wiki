@@ -1,18 +1,18 @@
 # Charu3 SE - Specification and Usage
 
-### Supported OS
+## Supported OS
 
 Microsoft Windows Vista and later
 
-### Installation Instructions
+## Installation Instructions
 
 Extract the zip file to a location of your choice. There is no installer. System repositories are not used.
 
-### Run
+## Run
 
 Run Charu3.exe at the extracted location.
 
-### Specifying a Data File
+## Specifying a Data File
 
 When you run Charu3 SE for the first time, a dialog box will appear asking you to create a data file or open an existing data file.
 Please create your own data file in the folder of your choice.
@@ -20,11 +20,6 @@ The data file format of Charu3 SE is the same as that of Charu3 and has not been
 
 Once the data file has been successfully set, the dialog will not appear again.
 The data file can be switched in the menu.
-
-### Run automatically at Windows startup
-
-Press the Windows logo key + R key, type `shell:startup` and select OK. This will open the Startup folder.
-Paste the Charu3.exe shortcut there.
 
 ### The Menu
 
@@ -37,28 +32,57 @@ This data is in the form of a tree-structured list that can be selected or edite
 The Data Tree View window can be popped up with any hotkey.
 (Or, by default, it can be opened by left-clicking on the notification area icon.)
 Which hotkey to be used can be set in the "General" tab of the "Settings" menu.
-The initial setting is `Alt+X`.
+The initial setting is `Alt`+`X`.
 
 Selecting an item in the data tree view and typing `Eneter` or double-clicking the item will paste the data (text) of that item into the currently active window.
-This is done by placing the text into the system clipboard once and letting Charu3 SE automatically type the keys to paste (typically `Ctrl+V`).
+This is done by placing the text into the system clipboard once and letting Charu3 SE automatically type the keys to paste (typically `Ctrl`+`V`).
 
-Some applications may keys other than `Ctrl+V` for pasting. (For example, `Ctrl+Y` for Emacs).
+Some applications may keys other than `Ctrl`+`V` for pasting. (For example, `Ctrl`+`Y` for Emacs).
 Therefore, you can also configure copy and paste keys according to the caption (title) of the active window.
 Please add the configuration to "Configuration in specific windows" in the "Key Event Settings" tab of the "Configuration" menu.
 
+## Operations in the Data Tree View
+
+### Mouse Operations
+(To Be Described)
+
+### Keyboard Operations
+(To Be Described)
+
+## Various Features
+
 ### One-Time Data
+(To Be Described)
 ### History Folder
+(To Be Described)
 ### Stock Mode
+(To Be Described)
 ### Optional Properties for Data
+(To Be Described)
 ### Substitution and Snippets
+(To Be Described)
 ### Plugins
-### Data Tree View Operation (Mouse and Keyboard)
+(To Be Described)
 ### Searching
+(To Be Described)
 ### Customizing Data Tree View Style
+(To Be Described)
 #### Data Tree Item Icon
+(To Be Described)
 
-### Information: Location of user settings file
+## Tips and Tricks
 
+### Location of User Settings File
 The location of the user settings save file `settings.json` and the state save file `state.json` is the folder `%AppData%\Charu3`.
 In Windows 10 `%AppData%` is usually `C:\Users\(user name)\AppData\Roaming`.
 Normally `AppData` is a hidden folder, so to view it in Explorer, select the Show hidden files option in the View tab of Explorer.
+
+### Run automatically at Windows startup
+Press the Windows logo key + R key, type `shell:startup` and select OK. This will open the Startup folder.
+Paste the Charu3.exe shortcut there.
+
+### Entering Tabs in the Edit Dialog
+You can enter tabs using the Ctrl+Tab keys.
+
+### The Edit dialog is too narrow
+You can drag the border of the dialog to make it wider. The vertical size is fixed.
