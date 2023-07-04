@@ -105,4 +105,4 @@ Paste the Charu3.exe shortcut there.
 You can enter tabs using the Ctrl+Tab keys.
 
 ### The Edit dialog is too narrow
-You can drag the border of the dialog to make it wider. The vertical size is fixed.
+You can drag the border of the dialog to enlarge the data editing column.
