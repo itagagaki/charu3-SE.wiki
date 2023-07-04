@@ -55,7 +55,7 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 | `Enter` | (if the selected item is data) put the data into the clipboard, paste it, and close the window; (if the selected item is a folder) expand it; (if the name of the item is being entered) complete the entry |
 | `Shift`+`Enter` | Put the data into the clipboard (if the selected item is data) and close the window without pasting; otherwise, the same as `Enter` |
 | `↑` or `Shift`+`Space` | Move to previous item |
-| `↓` または `Space` | Move to next item |
+| `↓` or `Space` | Move to next item |
 | `Shift`+`↑` | Move to previous folder (or any item if there is none) |
 | `Shift`+`↓` | Move to next folder (or any item if there is none) |
 | `→` | (if the selected item is in a collapsed folder) expand it; (if the selected item is in an expanded folder) move to a child item |
@@ -63,7 +63,7 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 | `Shift`+`←` | Collapse all ancestors of the selected item |
 | `Ctrl`+`Shift`+`←` | Collapse all |
 | `Delete` | Delete selected item |
-| `Tab` または `Ctrl`+`Space` | Select multiple item |
+| `Tab` or `Ctrl`+`Space` | Select multiple item |
 | `Ctrl`+`F` | Open Find dialog |
 | `F1` | Move the mouse pointer over the selected item -- useful for displaying tooltips |
 | `F2` | Rename selected item |
