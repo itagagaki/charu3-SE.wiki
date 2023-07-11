@@ -6,6 +6,8 @@ Microsoft Windows Vista and later
 
 ## Installation Instructions
 
+Ready-made binary releases are in https://github.com/itagagaki/charu3-SE/releases
+
 Extract the zip file to a location of your choice. There is no installer. System repositories are not used.
 
 ## Run
