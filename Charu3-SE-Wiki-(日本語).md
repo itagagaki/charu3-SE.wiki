@@ -6,6 +6,8 @@ Microsoft Windows Vista 以降
 
 ## インストール
 
+ビルド済みのバイナリーリリースは https://github.com/itagagaki/charu3-SE/releases にあります。
+
 zipファイルをお好きな場所に展開してください。インストーラーはありません。システムのリポジトリは使用しません。
 
 ## 起動
