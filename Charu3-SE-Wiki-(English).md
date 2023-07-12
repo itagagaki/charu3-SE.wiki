@@ -115,7 +115,7 @@ Press the Windows logo key + `R` key, type `shell:startup` and select OK. This w
 Paste the Charu3.exe shortcut there.
 
 ### Entering Tabs in the Edit Dialog
-You can enter tabs using the Ctrl+Tab keys.
+You can enter tabs using the `Ctrl` + `Tab` keys.
 
 ### The Edit dialog is too narrow
 You can drag the border of the dialog to enlarge the data editing column.
