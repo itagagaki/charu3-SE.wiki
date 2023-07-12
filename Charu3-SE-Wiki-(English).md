@@ -77,8 +77,13 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 (To Be Described)
 ### History Folder
 (To Be Described)
+
 ### Stock Mode
-(To Be Described)
+
+In stock mode, text copied to the clipboard is automatically added to the Charu3 data tree as one-time data, and when a paste operation is performed, the text is extracted from the tree one by one in order for pasting.
+
+The order in which data is retrieved can be selected from the "Stock Mode" tab in the "Settings" menu by selecting "First-In First-Out (FIFO)" or "Last-In First-Out (LIFO)".
+
 ### Optional Properties for Data
 (To Be Described)
 ### Substitution and Snippets
