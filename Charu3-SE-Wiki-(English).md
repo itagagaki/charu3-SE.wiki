@@ -46,7 +46,11 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 ## Operations in the Data Tree View
 
 ### Mouse Operations
-(To Be Described)
+
+- You can perform common operations -- click to select or rename items, expand/collapse folders, drag and drop items, etc.
+- Right-clicking brings up a menu.
+- Double-clicking a data item puts the data into the clipboard, pastes it, and closes the window.
+- Double-clicking a data item while holding down the Shift key puts the data into the clipboard and closes the window without pasting.
 
 ### Keyboard Operations
 
