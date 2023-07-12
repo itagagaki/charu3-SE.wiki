@@ -111,7 +111,7 @@ In Windows 10 `%AppData%` is usually `C:\Users\(user name)\AppData\Roaming`.
 Normally `AppData` is a hidden folder, so to view it in Explorer, select the Show hidden files option in the View tab of Explorer.
 
 ### Run automatically at Windows startup
-Press the Windows logo key + R key, type `shell:startup` and select OK. This will open the Startup folder.
+Press the Windows logo key + `R` key, type `shell:startup` and select OK. This will open the Startup folder.
 Paste the Charu3.exe shortcut there.
 
 ### Entering Tabs in the Edit Dialog
