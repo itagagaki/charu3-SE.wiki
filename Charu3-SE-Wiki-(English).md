@@ -74,7 +74,9 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 ## Various Features
 
 ### One-Time Data
-(To Be Described)
+
+One-time data is data that is automatically deleted from the data tree when it is read from the data tree for pasting. Data that is automatically added to the data tree in Storage Mode is one-time data.
+
 ### History Folder
 (To Be Described)
 
