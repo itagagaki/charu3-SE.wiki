@@ -23,11 +23,11 @@ The data file format of Charu3 SE is the same as that of Charu3 and has not been
 Once the data file has been successfully set, the dialog will not appear again.
 The data file can be switched in the menu.
 
-### The Menu
+## The Menu
 
 To open the menu, right-click on the notification area icon ![image](https://github.com/itagagaki/charu3-SE/assets/71218184/48a3841d-76ab-448f-93e8-5651e73246c5)
 
-### Basic Usage
+## Basic Usage
 
 The user can register the canned text that he/she often enters as data.
 This data is in the form of a tree-structured list that can be selected or edited in the "Data Tree View" window.
