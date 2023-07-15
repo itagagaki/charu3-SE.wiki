@@ -1,5 +1,9 @@
 # Charu3 SE - Specification and Usage
 
+## Overview
+
+Charu3 SE is a text input support tool for Windows. It can be invoked by keystrokes and allows you to select and paste canned text that has been predefined and registered in a tree structure. It also has some other features.
+
 ## Supported OS
 
 Microsoft Windows Vista and later
