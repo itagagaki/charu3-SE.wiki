@@ -72,6 +72,7 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 | `←` | Collapse if the selected item is an expanded folder, otherwise move to parent item (if any) |
 | `Shift`+`←` | Collapse all ancestors of the selected item |
 | `Ctrl`+`Shift`+`←` | Collapse all |
+| `Home` `End` `PgUp` `PgDn` | Move |
 | `Delete` | Delete selected item |
 | `Tab` or `Ctrl`+`Space` | Select multiple item |
 | `Ctrl`+`F` | Open Find dialog |
