@@ -100,7 +100,11 @@ The order in which data is retrieved can be selected from the "Stock Mode" tab i
 ### Substitution and Snippets
 (To Be Described)
 ### Plugins
-(To Be Described)
+
+However, the sample source code for the Charu3 plugin has some bugs, and past plugins may still have these bugs, so we do not believe it is completely safe to use.
+
+And we will consider changing the plugin interface in the future.
+
 ### Searching
 (To Be Described)
 ### Customizing Data Tree View Style
