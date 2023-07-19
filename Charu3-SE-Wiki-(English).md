@@ -101,6 +101,8 @@ The order in which data is retrieved can be selected from the "Stock Mode" tab i
 (To Be Described)
 ### Plugins
 
+The old Charu3 plugins can be used as they are. Create a subfolder `rw_plugin` in the folder where `Charu3.exe` is located, and put the Charu3 plugins in it, and it will be detected automatically.
+
 However, the sample source code for the Charu3 plugin has some bugs, and past plugins may still have these bugs, so we do not believe it is completely safe to use.
 
 And we will consider changing the plugin interface in the future.
