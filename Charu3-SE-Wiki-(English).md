@@ -87,7 +87,13 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 One-time data is data that is automatically deleted from the data tree when it is read from the data tree for pasting. Data that is automatically added to the data tree in Storage Mode is one-time data.
 
 ### History Folder
-(To Be Described)
+
+There are two types of folders: Normal Folders and History Folders.
+To create a normal folder, select [New] → [Folder] from the Data Tree View menu.
+If you select a folder and choose [Edit] from the menu, you can toggle between a normal folder and a history folder in the Edit dialog.
+The history folder automatically saves text that is copied to the clipboard.
+By default, up to two of the most recently copied items are saved, and earlier items are automatically deleted.
+This number can be set in the optional property `Count=<Number>` for each folder.
 
 ### Stock Mode
 
@@ -95,7 +101,7 @@ In stock mode, text copied to the clipboard is automatically added to the Charu3
 
 The order in which data is retrieved can be selected from the "Stock Mode" tab in the "Settings" menu by selecting "First-In First-Out (FIFO)" or "Last-In First-Out (LIFO)".
 
-### Optional Properties for Data
+### Optional Properties for Data and Folders
 (To Be Described)
 ### Substitution and Snippets
 (To Be Described)
