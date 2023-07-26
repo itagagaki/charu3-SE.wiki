@@ -89,8 +89,10 @@ One-time data is data that is automatically deleted from the data tree when it i
 ### History Folder
 
 There are two types of folders: Normal Folders and History Folders.
+
 To create a normal folder, select [New] → [Folder] from the Data Tree View menu.
 If you select a folder and choose [Edit] from the menu, you can toggle between a normal folder and a history folder in the Edit dialog.
+
 The history folder automatically saves text that is copied to the clipboard.
 By default, up to two of the most recently copied items are saved, and earlier items are automatically deleted.
 This number can be set in the optional property `Count=<Number>` for each folder.
