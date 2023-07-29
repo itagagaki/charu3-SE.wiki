@@ -101,7 +101,7 @@ This number can be set in the optional property `Count=<Number>` for each folder
 
 In stock mode, text copied to the clipboard is automatically added to the Charu3 data tree as one-time data, and when a paste operation is performed, the text is extracted from the tree one by one in order for pasting.
 
-The order in which data is retrieved can be selected from the "Stock Mode" tab in the "Settings" menu by selecting "First-In First-Out (FIFO)" or "Last-In First-Out (LIFO)".
+The order in which data is retrieved can be selected from the [Stock Mode] tab in the [Settings] menu by selecting "First-In First-Out (FIFO)" or "Last-In First-Out (LIFO)".
 
 ### Optional Properties for Data and Folders
 (To Be Described)
@@ -116,7 +116,11 @@ However, the sample source code for the Charu3 plugin has some bugs, and past pl
 And we will consider changing the plugin interface in the future.
 
 ### Searching
-(To Be Described)
+
+You can start a data search from the data tree view menu or by pressing `Ctrl`+`F`.
+
+In addition to this normal search, you can select an item by typing its name. For example, in the data tree view, typing `p` will take you to an item whose name begins with the letter p. Then quickly typing `i` will take you to an item whose name begins with pi. In this way, typing the name of an item will take you to that item. This feature can be adjusted in the [Data Tree View] tab of the [Settings] menu.
+
 ### Customizing Data Tree View Style
 (To Be Described)
 #### Data Tree Item Icon
