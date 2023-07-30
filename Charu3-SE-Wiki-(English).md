@@ -122,6 +122,9 @@ You can start a data search from the data tree view menu or by pressing `Ctrl`+`
 In addition to this normal search, you can select an item by typing its name. For example, in the data tree view, typing `p` will take you to an item whose name begins with the letter "p". Then quickly typing `i` will take you to an item whose name begins with "pi". In this way, typing the name of an item will take you to that item. This feature can be adjusted in the [Data Tree View] tab of the [Settings] menu.
 
 ### Customizing Data Tree View Style
+(To Be Described)
+
+#### Data Tree Item Icon
 
 In [Settings] → [Styles], you can specify a BMP image file with 22 18x18 pixels icons side by side, 18 pixels high and 396 pixels wide for 'Icon Set File'. The icons represent the following data or folders from left to right.
 
@@ -149,9 +152,6 @@ Data that performs keystrokes (closed)
 Data that performs keystrokes (open)
 
 Green (#00FF00) pixels are treated as transparent.
-
-#### Data Tree Item Icon
-(To Be Described)
 
 ## Tips and Tricks
 
