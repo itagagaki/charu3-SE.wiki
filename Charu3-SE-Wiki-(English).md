@@ -18,6 +18,8 @@ Extract the zip file to a location of your choice. There is no installer. System
 
 Run Charu3.exe at the extracted location.
 
+NOTE: Incorrect settings left over from buggy older versions (3.8.2 or earlier) may not work properly. If this happens, delete or save the `%AppData%\Charu3` folder and then run the latest version. For more information on this folder, please read [Location of User Settings File](#location-of-user-settings-file).
+
 ## Specifying a Data File
 
 When you run Charu3 SE for the first time, a dialog box will appear asking you to create a data file or open an existing data file.
