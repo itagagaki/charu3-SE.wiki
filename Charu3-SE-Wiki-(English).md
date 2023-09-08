@@ -201,4 +201,13 @@ As for the key to use for copying, we have to think a bit.
 The first thing that comes to mind is `Alt`+`W` (`kill-ring-save`), but this command gives an error if there is no selection (no mark set).
 So I created my own copy function for Charu3 and assigned it to `Ctrl`+`Alt`+`X` as follows.
 
+```
+;; copy region for charu
+(global-set-key (kbd "C-M-x") '(lambda ()
+				 (interactive)
+				 (if (use-region-p)
+				     (let ((str (filter-buffer-substring (region-beginning) (region-end)))) (kill-new str))
+				   (kill-new ""))))
+```
+
 This is perfect for Emacs support👍
