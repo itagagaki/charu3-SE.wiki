@@ -86,6 +86,8 @@ Please add the configuration to "Configuration in specific windows" in the "Key 
 
 ### One-Time Data
 
+There are two types of data: Permanent Data and One-time Data.
+
 One-time data is data that is automatically deleted from the data tree when it is read from the data tree for pasting. Data that is automatically added to the data tree in Storage Mode is one-time data.
 
 Clicking on the icon of the one-time data item in the data tree view changes it to permanent data.
