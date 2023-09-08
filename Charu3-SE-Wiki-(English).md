@@ -177,3 +177,28 @@ You can drag the border of the dialog to enlarge the data editing column.
 ### "Delay" settings in the [Key Event] tab under [Settings]
 
 There are options to set the delay time for copying and pasting. The smaller these values are, the faster and more comfortable the pasting will be. However, if they are too short, pasting may not work properly. The default value is 50 milliseconds, but this just follows the original Charu3, and we do not know if this time is appropriate for your system. Please try to set it to a range where the pasting can be performed normally.
+
+### Settings for Emacs
+
+The default setting for Emacs window titles is `(multiple-frames "%b" ("" invocation-name "@" system-name))`, but I have changed it to
+
+```
+;; frame title
+(setq frame-title-format '(multiple-frames ("%b - Emacs@" system-name) ("Emacs@" system-name)))
+```
+
+This will ensure that `Emacs@` is included in the window caption for both single and multiple frames.
+
+Then, if you add a key setting for windows whose "window name contains `Emacs@`" in the "Configuration in specific windows" of the "Key Event Settings" tab in the "Settings" menu of Charu3, you should be able to use Charu3 with Emacs as well.
+
+You may want to set `Ctrl`+`Y` as the key to use for pasting.
+(unless you have changed your Emacs key bindings)
+
+As for the key to use for copying, we have to think a bit.
+The first thing that comes to mind is `Alt`+`W` (`kill-ring-save`), but this command gives an error if there is no selection (no mark set).
+
+As for the key to use for copying, we have to think a bit.
+The first thing that comes to mind is `Alt`+`W` (`kill-ring-save`), but this command gives an error if there is no selection (no mark set).
+So I created my own copy function for Charu3 and assigned it to `Ctrl`+`Alt`+`X` as follows.
+
+This is perfect for Emacs support👍
