@@ -173,3 +173,7 @@ You can enter tabs using the `Ctrl` + `Tab` keys.
 
 ### The Edit dialog is too narrow
 You can drag the border of the dialog to enlarge the data editing column.
+
+### "Delay" settings in the [Key Event] tab under [Settings]
+
+There are options to set the delay time for copying and pasting. The smaller these values are, the faster and more comfortable the pasting will be. However, if they are too short, pasting may not work properly. The default value is 50 milliseconds, but this just follows the original Charu3, and we do not know if this time is appropriate for your system. Please try to set it to a range where the pasting can be performed normally.
