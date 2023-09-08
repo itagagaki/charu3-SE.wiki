@@ -49,6 +49,11 @@ Some applications may keys other than `Ctrl`+`V` for pasting. (For example, `Ctr
 Therefore, you can also configure copy and paste keys according to the caption (title) of the active window.
 Please add the configuration to "Configuration in specific windows" in the "Key Event Settings" tab of the "Configuration" menu.
 
+The Data Tree View window closes when:
+- The item is decided
+- The `ESC` key is pressed
+- The Data Tree View window loses focus due to the focus being moved to another window, etc.
+
 ## Operations in the Data Tree View
 
 ### Mouse Operations
