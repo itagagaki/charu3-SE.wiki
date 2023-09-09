@@ -164,7 +164,7 @@ In [Settings] → [Styles], you can specify a BMP image file with 22 18x18 pixel
 
 Green (#00FF00) pixels are treated as transparent.
 
-## Tips and Tricks
+## 💡Tips and Tricks
 
 ### Location of User Settings File
 The location of the user settings save file `settings.json` and the state save file `state.json` is the folder `%AppData%\Charu3`.
