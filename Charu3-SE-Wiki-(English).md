@@ -1,26 +1,26 @@
 # Charu3 SE - Specification and Usage
 
-## Overview
+## 🔶Overview
 
 Charu3 SE is a text input support tool for Windows. It can be invoked by keystrokes and allows you to select and paste canned text that has been predefined and registered in a tree structure. It also has some other features.
 
-## Supported OS
+## 🔶Supported OS
 
 Microsoft Windows Vista and later
 
-## Installation Instructions
+## 🔷Installation Instructions
 
 Ready-made binary releases are in https://github.com/itagagaki/charu3-SE/releases
 
 Extract the zip file to a location of your choice. There is no installer. System repositories are not used.
 
-## Run
+## 🔷Run
 
 Run Charu3.exe at the extracted location.
 
 NOTE: Incorrect settings left over from buggy older versions (3.8.2 or earlier) may not work properly. If this happens, delete or save the `%AppData%\Charu3` folder and then run the latest version. For more information on this folder, please read [Location of User Settings File](#location-of-user-settings-file).
 
-## Specifying a Data File
+## 🔷Specifying a Data File
 
 When you run Charu3 SE for the first time, a dialog box will appear asking you to create a data file or open an existing data file.
 Please create your own data file in the folder of your choice.
@@ -29,11 +29,11 @@ The data file format of Charu3 SE is the same as that of Charu3 and has not been
 Once the data file has been successfully set, the dialog will not appear again.
 The data file can be switched in the menu.
 
-## The Menu
+## 🔷The Menu
 
 To open the menu, right-click on the notification area icon ![image](https://github.com/itagagaki/charu3-SE/assets/71218184/48a3841d-76ab-448f-93e8-5651e73246c5)
 
-## Basic Usage
+## 🔷Basic Usage
 
 The user can register the canned text that he/she often enters as data.
 This data is in the form of a tree-structured list that can be selected or edited in the "Data Tree View" window.
@@ -54,7 +54,7 @@ The Data Tree View window closes when:
 - The `ESC` key is pressed
 - The Data Tree View window loses focus due to the focus being moved to another window, etc.
 
-## Operations in the Data Tree View
+## 👆Operations in the Data Tree View
 
 ### Mouse Operations
 
@@ -87,7 +87,7 @@ The Data Tree View window closes when:
 | `F2` | Rename selected item |
 | `F3` | Find next |
 
-## Various Features
+## ✨Various Features
 
 ### One-Time Data
 
