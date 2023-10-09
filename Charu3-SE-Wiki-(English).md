@@ -18,7 +18,12 @@ Extract the zip file to a location of your choice. There is no installer. System
 
 Run Charu3.exe at the extracted location.
 
-NOTE: Incorrect settings left over from buggy older versions (3.8.2 or earlier) may not work properly. If this happens, delete or save the `%AppData%\Charu3` folder and then run the latest version. For more information on this folder, please read [Location of User Settings File](#location-of-user-settings-file).
+NOTE: Older versions (from 3.8.0 to 3.8.2) had a bug in the initialization of settings that may have resulted in incorrect settings.
+If you have run these versions before, please follow the procedure below to reset the settings once.
+Sorry for the inconvenience.
+
+#### How to reset settings
+To reset to the default settings, start Charu3 while holding down the Shift key and select "Yes" in the dialog box that appears.
 
 ## 🔷Specifying a Data File
 
@@ -86,6 +91,7 @@ The Data Tree View window closes when:
 | `F1` | Move the mouse pointer over the selected item -- useful for displaying tooltips |
 | `F2` | Rename selected item |
 | `F3` | Find next |
+| `Shift`+`F3` | Find previous |
 
 ## ✨Various Features
 
@@ -167,9 +173,16 @@ Green (#00FF00) pixels are treated as transparent.
 ## 💡Tips and Tricks
 
 ### Location of User Settings File
+
+#### Normal mode (AppData mode)
+
 The location of the user settings save file `settings.json` and the state save file `state.json` is the folder `%AppData%\Charu3`.
 In Windows 10 `%AppData%` is usually `C:\Users\(user name)\AppData\Roaming`.
 Normally `AppData` is a hidden folder, so to view it in Explorer, select the Show hidden files option in the View tab of Explorer.
+
+#### Portable mode
+
+If you place a plain file named `FORCE_INTO_PORTABLE_MODE` (empty or otherwise) in the folder of the Charu3.exe to be executed and run it, it will be in portable mode, and the user settings save file and the status save file will be read and written to the folder with the Charu3.exe instead of `%AppData%\Charu3` folder.
 
 ### Run automatically at Windows startup
 Press the Windows logo key + `R` key, type `shell:startup` and select OK. This will open the Startup folder.
