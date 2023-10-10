@@ -47,7 +47,7 @@ The Data Tree View window can be popped up with any hotkey.
 Which hotkey to be used can be set in the "General" tab of the "Settings" menu.
 The initial setting is `Alt`+`X`.
 
-Left-click in the data tree view to display the context menu. New data or folders can be added using the [New] button.
+Left-click in the data tree view to display the context menu. New data or folders can be added using the [New].
 
 Selecting an item in the data tree view and typing `Eneter` or double-clicking the item will paste the data (text) of that item into the currently active window.
 This is done by placing the text into the system clipboard once and letting Charu3 SE automatically type the keys to paste (typically `Ctrl`+`V`).
