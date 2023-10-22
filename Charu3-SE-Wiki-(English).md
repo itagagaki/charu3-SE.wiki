@@ -129,7 +129,7 @@ The order in which data is retrieved can be selected from the [Stock Mode] tab i
 
 Above the text box in the Edit data dialog, there is a snippet list (① in the figure). Selecting a snippet name from this list will insert the snippet data at the cursor position of the text box. Using ②, you can select a file and insert its path name at the cursor position of the text box.
 
-![2023-10-22 17 31 33](https://github.com/itagagaki/charu3-SE/assets/71218184/39d988a0-d823-45f9-9d48-787da8b1e6c9)
+![edite](https://github.com/itagagaki/charu3-SE/assets/71218184/b5c13ea6-d50f-461c-bd0b-0b1b3ee48007)
 
 The list of snippets can be customized by editing _locale\en\snippets.json (if your Windows display language is not Japanese) in the Charu3.exe folder.
 
