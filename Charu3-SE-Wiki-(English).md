@@ -105,7 +105,7 @@ One-time data is data that is automatically deleted from the data tree when it i
 
 Clicking on the icon of the one-time data item in the data tree view changes it to permanent data.
 
-### History Folder
+### History Folders
 
 There are two types of folders: Normal Folders and History Folders.
 
@@ -126,15 +126,33 @@ The order in which data is retrieved can be selected from the [Stock Mode] tab i
 
 Optional properties that can be set for data and folders are in the form `property-name=value` and include the following
 
-Target: All data and folders
+#### All data and folders
 
 | property-name | value | Description |
 | --- | --- | --- |
-| Macro | format-name | Specifies the name of the DLL that performs replacements in data formats other than Charu3 |
-| BeforeKey | key-descriptor | Keys to press before pasting; e.g.: BeforKey=tab;5 |
-| AfterKey | key-descriptor | Keys to press after pasting; e.g.: BeforKey=enter;5 |
-| HotKey | hotkey-descriptor | Set a hotkey to open the Data Tree View and select this item |
-| DirectCopyKey | hotkey-descriptor | Set a hotkey to copy the selected text to this item |
+| `Macro` | format-name | Specifies the name of the DLL that performs replacements in data formats other than Charu3 |
+| `BeforeKey` | key-descriptor | Keys to press before pasting; e.g.: BeforKey=tab;5 |
+| `AfterKey` | key-descriptor | Keys to press after pasting; e.g.: BeforKey=enter;5 |
+| `HotKey` | hotkey-descriptor | Set a hotkey to open the Data Tree View and select this item |
+| `DirectCopyKey` | hotkey-descriptor | Set a hotkey to copy the selected text to this item |
+
+#### All folders
+
+| property-name | value | Description |
+| --- | --- | --- |
+| `Move` | `yes` or `no` | `yes` moves selected and pasted data to the top of the folder. The default is `no`. |
+
+#### History folders
+
+| property-name | value | Description |
+| --- | --- | --- |
+| `Count` | Positive integer | Maximum number of data to store |
+| `ArchiveUnit` | Positive integer | Unit of measure for archiving stored data |
+| `ClearRec` | `yes` or `no` | If set to `yes`, previous history data will not be loaded when starting Charu3. The default is `no`. |
+| `Lock` | `yes` or `no` | If `yes`, data is permanent data; if `no`, data is temporary data. The default is `yes`. |
+| `Number` | `yes` or `no` | Whether to number data names. The default is `yes`. |
+| `TitleLen` | Positive integer | Length of the name of the data to be stored. Default is 32 (bytes). |
+| `DuplicationCheck` | `yes` or `no` | If `yes`, the same data as last time will not be imported. The default is `yes`. |
 
 ### Snippets
 
