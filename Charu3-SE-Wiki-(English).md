@@ -124,8 +124,18 @@ The order in which data is retrieved can be selected from the [Stock Mode] tab i
 
 ### Optional Properties for Data and Folders
 (To Be Described)
-### Substitution and Snippets
+
+### Snippets
+
+Above the text box in the Edit data dialog, there is a snippet list (① in the figure). Selecting a snippet name from this list will insert the snippet data at the cursor position of the text box. Using ②, you can select a file and insert its path name at the cursor position of the text box.
+
+![2023-10-22 17 31 33](https://github.com/itagagaki/charu3-SE/assets/71218184/39d988a0-d823-45f9-9d48-787da8b1e6c9)
+
+The list of snippets can be customized by editing _locale\en\snippets.json (if your Windows display language is not Japanese) in the Charu3.exe folder.
+
+### Substitution (Charu3 macro)
 (To Be Described)
+
 ### Plugins
 
 The old Charu3 plugins can be used as they are. Create a subfolder `rw_plugin` in the folder where `Charu3.exe` is located, and put the Charu3 plugins in it, and it will be detected automatically.
