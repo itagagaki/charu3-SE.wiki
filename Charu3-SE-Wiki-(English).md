@@ -162,7 +162,7 @@ Using ②, you can select a file and insert its path name at the cursor position
 
 ![edite](https://github.com/itagagaki/charu3-SE/assets/71218184/b5c13ea6-d50f-461c-bd0b-0b1b3ee48007)
 
-The list of snippets can be customized by editing _locale\en\snippets.json (if your Windows display language is not Japanese) in the Charu3.exe folder.
+The list of snippets can be customized by editing `_locale\en\snippets.json` (if your Windows display language is not Japanese) in the Charu3.exe folder.
 
 ### Replacements (macro)
 
@@ -197,7 +197,7 @@ Note: Although it looks like XML at a glance, it cannot be nested.
 
 ##### Data compatibility plugins
 
-Create a subfolder `rw_plugin` in the same folder as Charu3.exe and put the data compatibility plugin in it, it will be detected automatically.
+Create a subfolder `rw_plugin` in the Charu3.exe folder and put the data compatibility plugin in it, it will be detected automatically.
 
 However, I have not confirmed the functionality of the previous plugins.
 Also, I found bugs in the sample sources for the old Charu3 plugin.
