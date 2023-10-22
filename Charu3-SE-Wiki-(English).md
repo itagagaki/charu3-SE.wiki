@@ -122,8 +122,18 @@ In stock mode, text copied to the clipboard is automatically added to the Charu3
 
 The order in which data is retrieved can be selected from the [Stock Mode] tab in the [Settings] menu by selecting "First-In First-Out (FIFO)" or "Last-In First-Out (LIFO)".
 
-### Optional Properties for Data and Folders
-(To Be Described)
+### Optional Properties
+
+Optional properties that can be set for data and folders are in the form `property-name=value` and include the following
+
+Target: All data and folders
+
+| property-name | value | Description |
+| Macro | format-name | Specifies the name of the DLL that performs replacements in data formats other than Charu3 |
+| BeforeKey | key-descriptor | Keys to press before pasting; e.g.: BeforKey=tab;5 |
+| AfterKey | key-descriptor | Keys to press after pasting; e.g.: BeforKey=enter;5 |
+| HotKey | hotkey-descriptor | Set a hotkey to open the Data Tree View and select this item |
+| DirectCopyKey | hotkey-descriptor | Set a hotkey to copy the selected text to this item |
 
 ### Snippets
 
