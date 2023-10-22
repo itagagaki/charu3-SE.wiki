@@ -129,6 +129,7 @@ Optional properties that can be set for data and folders are in the form `proper
 Target: All data and folders
 
 | property-name | value | Description |
+| --- | --- | --- |
 | Macro | format-name | Specifies the name of the DLL that performs replacements in data formats other than Charu3 |
 | BeforeKey | key-descriptor | Keys to press before pasting; e.g.: BeforKey=tab;5 |
 | AfterKey | key-descriptor | Keys to press after pasting; e.g.: BeforKey=enter;5 |
