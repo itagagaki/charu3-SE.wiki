@@ -161,7 +161,7 @@ Note: Although it looks like XML at a glance, it cannot be nested.
 | `$SEL` | replaced by the selected text in the active window |
 | `$CLIP` | replaced by the clipboard contents |
 | `$SHELL<executable filename>` | run `executable filename`, replaced by empty. |
-| `$RELATE<pathname of a file>` | opens the `file` with the associated program, replaced by empty. |
+| `$RELATE<pathname-of-a-file>` | opens the `file` with the associated program, replaced by empty. |
 | `$PLUG-IN<DLL,string>` | calls `DLL` with `string` as a parameter and replaced with the string returned by the DLL |
 
 ### Plugins
