@@ -22,7 +22,7 @@ NOTE: Older versions (from 3.8.0 to 3.8.2) had a bug in the initialization of se
 If you have run these versions before, please follow the procedure below to reset the settings once.
 Sorry for the inconvenience.
 
-#### How to reset settings
+##### How to reset settings
 To reset to the default settings, start Charu3 while holding down the Shift key and select "Yes" in the dialog box that appears.
 
 ## 🔷Specifying a Data File
@@ -126,7 +126,7 @@ The order in which data is retrieved can be selected from the [Stock Mode] tab i
 
 Optional properties that can be set for data and folders are in the form `property-name=value` and include the following
 
-#### All data and folders
+##### All data and folders
 
 | property-name | value | Description |
 | --- | --- | --- |
@@ -136,13 +136,13 @@ Optional properties that can be set for data and folders are in the form `proper
 | `HotKey` | hotkey-descriptor | Set a hotkey to open the Data Tree View and select this item |
 | `DirectCopyKey` | hotkey-descriptor | Set a hotkey to copy the selected text to this item |
 
-#### All folders
+##### All folders
 
 | property-name | value | Description |
 | --- | --- | --- |
 | `Move` | `yes` or `no` | `yes` moves selected and pasted data to the top of the folder. The default is `no`. |
 
-#### History folders
+##### History folders
 
 | property-name | value | Description |
 | --- | --- | --- |
@@ -195,11 +195,19 @@ Note: Although it looks like XML at a glance, it cannot be nested.
 
 ### Plugins
 
-The old Charu3 plugins can be used as they are. Create a subfolder `rw_plugin` in the folder where `Charu3.exe` is located, and put the Charu3 plugins in it, and it will be detected automatically.
+##### Data compatibility plugins
 
-However, the sample source code for the Charu3 plugin has some bugs, and past plugins may still have these bugs, so we do not believe it is completely safe to use.
+Create a subfolder `rw_plugin` in the same folder as Charu3.exe and put the data compatibility plugin in it, it will be detected automatically.
 
-And we will consider changing the plugin interface in the future.
+However, I have not confirmed the functionality of the previous plugins.
+Also, I found bugs in the sample sources for the old Charu3 plugin.
+Therefore, we do not consider older plugins to be completely safe to use, as they may contain bugs.
+
+##### General plugins
+
+We have noticed that old plugins do not work properly with the Charu3 SE.
+So, I tried to rebuild those plugins again in the current development environment and found that they could not be built due to missing source code.
+I have tried to contact the original author, but have not received a response yet.
 
 ### Searching
 
@@ -210,7 +218,7 @@ In addition to this normal search, you can select an item by typing its name. Fo
 ### Customizing Data Tree View Style
 (To Be Described)
 
-#### Data Tree Item Icon
+##### Data Tree Item Icon
 
 In [Settings] → [Styles], you can specify a BMP image file with 22 18x18 pixels icons side by side, 18 pixels high and 396 pixels wide for 'Icon Set File'. The icons represent the following data or folders from left to right.
 
