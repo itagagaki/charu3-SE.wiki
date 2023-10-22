@@ -160,8 +160,8 @@ Note: Although it looks like XML at a glance, it cannot be nested.
 | `$ampm` | replaced by 午前 or 午後 (Japanese) of the current time |
 | `$SEL` | replaced by the selected text in the active window |
 | `$CLIP` | replaced by the clipboard contents |
-| `$SHELL<executable filename>` | execute `executable filename`, replaced by empty. |
-| `$RELATE<filename>` | open the `filename` with the associated program, replaced by empty. |
+| `$SHELL<executable filename>` | run `executable filename`, replaced by empty. |
+| `$RELATE<pathname of a file>` | opens the `file` with the associated program, replaced by empty. |
 | `$PLUG-IN<DLL,string>` | calls `DLL` with `string` as a parameter and replaced with the string returned by the DLL |
 
 ### Plugins
