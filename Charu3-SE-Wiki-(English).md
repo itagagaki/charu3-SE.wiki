@@ -127,7 +127,9 @@ The order in which data is retrieved can be selected from the [Stock Mode] tab i
 
 ### Snippets
 
-Above the text box in the Edit data dialog, there is a snippet list (① in the figure). Selecting a snippet name from this list will insert the snippet data at the cursor position of the text box. Using ②, you can select a file and insert its path name at the cursor position of the text box.
+Above the text box in the Edit data dialog, there is a snippet list (① in the figure). Selecting a snippet name from this list will insert the snippet data at the cursor position of the text box.
+
+Using ②, you can select a file and insert its path name at the cursor position of the text box.
 
 ![edite](https://github.com/itagagaki/charu3-SE/assets/71218184/b5c13ea6-d50f-461c-bd0b-0b1b3ee48007)
 
