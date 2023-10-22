@@ -135,8 +135,34 @@ Using ②, you can select a file and insert its path name at the cursor position
 
 The list of snippets can be customized by editing _locale\en\snippets.json (if your Windows display language is not Japanese) in the Charu3.exe folder.
 
-### Substitution (Charu3 macro)
-(To Be Described)
+### Replacements (macro)
+
+The following replacements are applied to text between `<charuMACRO>` and `</charuMACRO>` in the data. `<charuMACRO>` and `</charuMACRO>` will not be inserted.
+
+Note: Although it looks like XML at a glance, it cannot be nested.
+
+| String to be replaced | Result |
+| --- | --- |
+| `$Y` | replaced by the current 4-digit year |
+| `$Y` | replaced by the current 2-digit year |
+| `$WH` | replaced by the current 2 digit Japanese year |
+| `$M` | replaced by the current 2-digit month |
+| `$MM` | replaced by the current month (3-letter abbreviated English Jan, Feb, Mar, ...) |
+| `$D` | replaced by the current 2-digit day of the month |
+| `$ddd` | replaced by the current day of the week in English (Sunday, Monday, Tuesday, ...) |
+| `$dd` | replaced by the current English day of the week (3-letter abbreviation Sun, Mon, Tue, ...) |
+| `$d` | replaced by the current day of the week in Japanese (日, 月, 火, ...) |
+| `$H` | replaced by the 2-digit hour (24-hour notation) of the current time |
+| `$h` | replaced by the 2-digit hour (12-hour notation) of the current time |
+| `$m` | replaced by the 2-digit minute of the current time |
+| `$s` | replaced by the 2-digit second of the current time |
+| `$AMPM` | replaced by AM or PM of the current time |
+| `$ampm` | replaced by 午前 or 午後 (Japanese) of the current time |
+| `$SEL` | replaced by the selected text in the active window |
+| `$CLIP` | replaced by the clipboard contents |
+| `$SHELL<executable filename>` | execute `executable filename`, replaced by empty. |
+| `$RELATE<filename>` | open the `filename` with the associated program, replaced by empty. |
+| `$PLUG-IN<DLL,string>` | calls `DLL` with `string` as a parameter and replaced with the string returned by the DLL |
 
 ### Plugins
 
