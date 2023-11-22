@@ -271,6 +271,10 @@ You can enter tabs using the `Ctrl` + `Tab` keys.
 ### The Edit dialog is too narrow
 You can drag the border of the dialog to enlarge the data editing column.
 
+### "Location to Pop-up" setting in the [Data Tree View] tab under [Settings]
+
+Selecting "By the Caret" causes the data tree view to pop-up by the caret (text entry cursor) position in the active window. Unfortunately, this does not work as expected in all applications. Some applications do not provide the caret position, in which case the pop-up position will be in the upper left corner of the window.
+
 ### "Delay" settings in the [Key Event] tab under [Settings]
 
 There are options to set the delay time for copying and pasting. The smaller these values are, the faster and more comfortable the pasting will be. However, if they are too short, pasting may not work properly. The default value is 50 milliseconds, but this just follows the original Charu3, and we do not know if this time is appropriate for your system. Please try to set it to a range where the pasting can be performed normally.
