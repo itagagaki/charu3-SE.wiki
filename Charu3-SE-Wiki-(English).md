@@ -273,7 +273,7 @@ You can drag the border of the dialog to enlarge the data editing column.
 
 ### "Location to Pop-up" setting in the [Data Tree View] tab under [Settings]
 
-Selecting "By the Caret" causes the data tree view to pop-up by the caret (text entry cursor) position in the active window. Unfortunately, this does not work as expected in all applications. Some applications do not provide the caret position, in which case the pop-up position will be in the upper left corner of the window.
+Selecting "By the Caret" causes the data tree view to appear by the caret (text entry cursor) in the active window. Unfortunately, this does not work as expected in all applications. For applications that do not report the caret position, the data tree view will appear in the upper left corner of the window.
 
 ### "Delay" settings in the [Key Event] tab under [Settings]
 
