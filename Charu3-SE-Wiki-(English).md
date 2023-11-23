@@ -216,7 +216,21 @@ You can start a data search from the data tree view menu or by pressing `Ctrl`+`
 In addition to this normal search, you can select an item by typing its name. For example, in the data tree view, typing `p` will take you to an item whose name begins with the letter "p". Then quickly typing `i` will take you to an item whose name begins with "pi". In this way, typing the name of an item will take you to that item. This feature can be adjusted in the [Data Tree View] tab of the [Settings] menu.
 
 ### Customizing Data Tree View Style
-(To Be Described)
+
+You can customize the style of the data tree view by going to [Settings] → [Style].
+
+The [Read Style Settings File] button in the dialog allows you to load a json file like the one below. Each value you load will be reflected in the dialog.
+
+```
+{
+	"backgroundColor": "#ffffee",
+	"borderColor": "#ff9900",
+	"fontName": "Arial",
+	"fontSize": 90,
+	"iconFile": "itemIcon.bmp",
+	"textColor": "#663300"
+}
+```
 
 ##### Data Tree Item Icon
 
