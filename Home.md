@@ -6,4 +6,5 @@ ENGLISH: Please go to [Charu3 SE Wiki (English)](https://github.com/itagagaki/ch
 
 ## Binaries Distribution Points
 
+* [GitHub](https://github.com/itagagaki/charu3-SE/releases)
 * [Vector](https://www.vector.co.jp/soft/winnt/util/se525673.html)
