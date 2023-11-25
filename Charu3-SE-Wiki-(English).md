@@ -2,7 +2,11 @@
 
 ## 🔶Overview
 
-Charu3 SE is a text input support tool for Windows. It can be invoked by keystrokes and allows you to select and paste canned text that has been predefined and registered in a tree structure. It also has some other features.
+Charu3 SE is a text input support tool for Windows.
+You can invoke the "Data Tree View", select canned text previously registered there, and paste it into the active window.
+The data to be registered in the Data Tree View can be structured hierarchically using folders, and the operation is similar to finding and opening files in Explorer's folder view.
+
+There are also a number of other features.
 
 ## 🔶Supported OS
 
