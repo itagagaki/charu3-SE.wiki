@@ -1,1 +1,0 @@
-* [Vector](https://www.vector.co.jp/soft/winnt/util/se525673.html)
