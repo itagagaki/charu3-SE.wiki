@@ -1,6 +1,5 @@
 # Charu3 SE ‐ Text Input Support Tool for Windows
-
-(テキスト入力をサポートするWindowsツール)
+# (テキスト入力をサポートするWindowsツール)
 
 English: Please go to [Charu3 SE Wiki (English) · itagagaki/charu3-SE Wiki](https://github.com/itagagaki/charu3-SE/wiki/Charu3-SE-Wiki-(English))
 
