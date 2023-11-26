@@ -4,7 +4,7 @@
 
 Charu3 SE is a text input support tool for Windows.
 You can invoke the "Data Tree View", select canned text previously registered there, and paste it into the active window.
-The data to be registered in the Data Tree can be structured hierarchically using folders, and the operation is similar to finding and opening files in Explorer's folder view.
+The data to be registered in the Data Tree can be structured hierarchically using folders.
 
 There are also a number of other features.
 
