@@ -32,8 +32,7 @@ To reset to the default settings, start Charu3 while holding down the Shift key 
 ## 🔷Specifying a Data File
 
 When you run Charu3 SE for the first time, a dialog box will appear asking you to create a data file or open an existing data file.
-Please create your own data file in the folder of your choice.
-The data file format of Charu3 SE is the same as that of Charu3 and has not been changed at all, so if you have Charu3 data, you can specify it.
+Please create a new data file in a folder of your choice or specify an existing data file in Charu3 format.
 
 Once the data file has been successfully set, the dialog will not appear again.
 The data file can be switched in the menu.
