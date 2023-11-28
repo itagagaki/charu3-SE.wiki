@@ -8,3 +8,8 @@ ENGLISH --> Please go to [Charu3 SE Wiki (English)](https://github.com/itagagaki
 
 * [GitHub](https://github.com/itagagaki/charu3-SE/releases)
 * [Vector](https://www.vector.co.jp/soft/winnt/util/se525673.html)
+
+## 紹介記事
+
+* [テキスト入力支援ツール「Charu3」のOSS移植版「Charu3 SE」v3.9.0公開 ほか - ダイジェストニュース - 窓の杜](https://forest.watch.impress.co.jp/docs/digest/1539508.html)
+* [翻訳者のためのメール効率化術【基本編】｜翻訳ジャーニー](https://note.com/honyakujourney/n/n93f4a384712e)
