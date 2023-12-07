@@ -25,3 +25,4 @@ ENGLISH --> Please go to [Charu3 SE Wiki (English)](https://github.com/itagagaki
 * [PC用ソフトの紹介｜株式会社ネットアシスト](https://www.netassist.ne.jp/techblog/11528/)
 * [クリップボード拡張＋入力支援 - Charu3 | 明るくゆかいな社員たち](http://switch-case.jugem.jp/?eid=19)
 * [Charu3 ［74thHeaven］](https://74th.net/archives/8665)
+* [窓の杜 - 【Review NEWS】マクロ拡張機能が追加されたテキスト入力支援ソフト「Charu3」v3.02.01](https://forest.watch.impress.co.jp/article/2003/02/05/charu3.html)
