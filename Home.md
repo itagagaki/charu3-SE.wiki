@@ -18,3 +18,4 @@ ENGLISH --> Please go to [Charu3 SE Wiki (English)](https://github.com/itagagaki
 * [翻訳者のためのメール効率化術【基本編】｜翻訳ジャーニー](https://note.com/honyakujourney/n/n93f4a384712e)
 * [コピペ作業が2.5倍速！Charu3（チャル）のストックモードで作業を効率化 | cocomoni-blog](https://cocoon-moni.com/charu3-copypaste/)
 * [Charu3（チャル）でコピペが3倍速くなる！使い方を3分で解説≪Win10対応マクロ≫ | いちたの祭り日誌](https://creative-ict.net/archives/3175)
+* [｢ファイル名に日付を手入力｣そんな非効率な作業を一掃してくれる&quot;フリーソフトの名前&quot; このツールを知らないと人生大損 | PRESIDENT Online（プレジデントオンライン）](https://president.jp/articles/-/52790)
