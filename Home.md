@@ -21,5 +21,6 @@ ENGLISH --> Please go to [Charu3 SE Wiki (English)](https://github.com/itagagaki
 * [Charu3！入力支援(クリップボード履歴管理/定型文入力)とランチャーを同時にこなす、最強の効率化ソフト！](https://retu27.com/charu3.html)
 * [テキスト入力が楽々になる入力支援フリーソフト 『Charu3』 時刻や署名、クリップボード管理など多機能 - PCあれこれ探索](https://pc.mogeringo.com/archives/41238#comment-483149)
 * [｢ファイル名に日付を手入力｣そんな非効率な作業を一掃してくれる&quot;フリーソフトの名前&quot; このツールを知らないと人生大損 | PRESIDENT Online（プレジデントオンライン）](https://president.jp/articles/-/52790)
+* [テキストのコピペ作業を支援する便利ツール「charu3」｜株式会社ゼロワンアース](https://01earth.jp/lifehack/productivity/copypest/)
 * [PC用ソフトの紹介｜株式会社ネットアシスト](https://www.netassist.ne.jp/techblog/11528/)
 * [Charu3 ［74thHeaven］](https://74th.net/archives/8665)
