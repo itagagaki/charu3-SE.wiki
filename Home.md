@@ -23,4 +23,5 @@ ENGLISH --> Please go to [Charu3 SE Wiki (English)](https://github.com/itagagaki
 * [｢ファイル名に日付を手入力｣そんな非効率な作業を一掃してくれる&quot;フリーソフトの名前&quot; このツールを知らないと人生大損 | PRESIDENT Online（プレジデントオンライン）](https://president.jp/articles/-/52790)
 * [テキストのコピペ作業を支援する便利ツール「charu3」｜株式会社ゼロワンアース](https://01earth.jp/lifehack/productivity/copypest/)
 * [PC用ソフトの紹介｜株式会社ネットアシスト](https://www.netassist.ne.jp/techblog/11528/)
+* [クリップボード拡張＋入力支援 - Charu3 | 明るくゆかいな社員たち](http://switch-case.jugem.jp/?eid=19)
 * [Charu3 ［74thHeaven］](https://74th.net/archives/8665)
