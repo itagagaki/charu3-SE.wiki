@@ -177,7 +177,6 @@ Note: Although it looks like XML at a glance, it cannot be nested.
 | --- | --- |
 | `$Y` | replaced by the current 4-digit year |
 | `$Y` | replaced by the current 2-digit year |
-| `$WH` | replaced by the current 2 digit Japanese year |
 | `$M` | replaced by the current 2-digit month |
 | `$MM` | replaced by the current month (3-letter abbreviated English Jan, Feb, Mar, ...) |
 | `$D` | replaced by the current 2-digit day of the month |
