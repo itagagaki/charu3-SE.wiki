@@ -12,6 +12,7 @@ ENGLISH --> Please go to [Charu3 SE Wiki (English)](https://github.com/itagagaki
 ## Charu3 SE 紹介記事
 
 * [テキスト入力支援ツール「Charu3」のOSS移植版「Charu3 SE」v3.9.0公開 ほか - ダイジェストニュース - 窓の杜](https://forest.watch.impress.co.jp/docs/digest/1539508.html)
+* [ソフトアンテナ](https://softantenna.com/softwares/7727-charu3-se)
 
 ## Charu3 紹介記事
 
